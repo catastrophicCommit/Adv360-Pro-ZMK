@@ -90,11 +90,11 @@
 
         kde {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                                      &trans  &trans            &trans         &trans         &trans         &trans             &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                                      &trans  &kp LS(LG(LEFT))  &kp LG(PG_UP)  &kp LG(ENTER)  &kp LG(PG_DN)  &kp LS(LG(RIGHT))  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &kp LG(LEFT)      &kp LG(DOWN)   &kp LG(UP)     &kp LG(RIGHT)  &trans             &trans
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans      &trans                  &trans            &trans         &trans         &trans         &trans             &trans
-&trans  &trans  &trans  &trans  &trans          &trans  &trans  &trans      &trans  &trans  &trans                    &trans         &trans         &trans         &trans             &trans
+&trans  &kp LG(F1)  &kp LG(F2)  &kp LG(F3)  &kp LG(F4)  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LS(LG(LEFT))  &kp LG(PG_UP)  &kp LG(ENTER)  &kp LG(PG_DN)  &kp LS(LG(RIGHT))  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LG(LEFT)  &kp LG(DOWN)  &kp LG(UP)  &kp LG(RIGHT)  &kp LA(F4)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &kp LG(LC(LEFT))  &kp LG(LC(RIGHT))  &kp LG(W)  &kp LG(T)  &kp LG(V)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
     };
