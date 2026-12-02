@@ -10,6 +10,270 @@
         #include "macros.dtsi"
       #include "version.dtsi"
 
+        tm_split_lr: tm_split_lr {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp LS(BSLH)>;
+        };
+
+        tm_split_tb: tm_split_tb {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp MINUS>;
+        };
+
+        tm_zoom: tm_zoom {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp M>;
+        };
+
+        tm_layout: tm_layout {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp SPACE>;
+        };
+
+        tm_close: tm_close {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp X>;
+        };
+
+        tm_left: tm_left {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp H>;
+        };
+
+        tm_down: tm_down {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp J>;
+        };
+
+        tm_up: tm_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp K>;
+        };
+
+        tm_right: tm_right {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp L>;
+        };
+
+        tm_copy: tm_copy {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp LBKT>;
+        };
+
+        tm_prev: tm_prev {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp P>;
+        };
+
+        tm_next: tm_next {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N>;
+        };
+
+        tm_new: tm_new {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp C>;
+        };
+
+        tm_rename: tm_rename {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp COMMA>;
+        };
+
+        tm_detach: tm_detach {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp D>;
+        };
+
+        tm_resize_left: tm_resize_left {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp LS(H)>;
+        };
+
+        tm_resize_down: tm_resize_down {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp LS(J)>;
+        };
+
+        tm_resize_up: tm_resize_up {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp LS(K)>;
+        };
+
+        tm_resize_right: tm_resize_right {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp LS(L)>;
+        };
+
+        tm_sessions: tm_sessions {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp S>;
+        };
+
+        tm_windows: tm_windows {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp W>;
+        };
+
+        tm_paste: tm_paste {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp RBKT>;
+        };
+
+        tm_reload: tm_reload {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp R>;
+        };
+
+        tm_command: tm_command {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp LS(SEMI)>;
+        };
+
+        tm_window_1: tm_window_1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N1>;
+        };
+
+        tm_window_2: tm_window_2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N2>;
+        };
+
+        tm_window_3: tm_window_3 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N3>;
+        };
+
+        tm_window_4: tm_window_4 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N4>;
+        };
+
+        tm_window_5: tm_window_5 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N5>;
+        };
+
+        tm_window_6: tm_window_6 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N6>;
+        };
+
+        tm_window_7: tm_window_7 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N7>;
+        };
+
+        tm_window_8: tm_window_8 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N8>;
+        };
+
+        tm_window_9: tm_window_9 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <40>;
+            tap-ms = <30>;
+            bindings = <&kp LC(SPACE)>, <&kp N9>;
+        };
+
         hm: homerow_mods {
             compatible = "zmk,behavior-hold-tap";
             label = "HOMEROW_MODS";
@@ -31,7 +295,7 @@
 &kp TAB    &kp Q      &kp W     &kp E     &kp R      &kp T   &none                                                     &none      &kp Y   &kp U   &kp I      &kp O     &kp P     &kp BSLH
 &kp ESC    &kp A      &kp S     &kp D     &kp F      &kp G   &none      &kp LCTRL  &kp LALT      &kp LGUI   &kp RCTRL  &none      &kp H   &kp J   &kp K      &kp L     &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z      &kp X     &kp C     &kp V      &kp B                         &lt 5 HOME      &kp PG_UP                        &kp N   &kp M   &kp COMMA  &kp DOT   &kp FSLH  &kp RSHFT
-&mo 2      &kp GRAVE  &kp CAPS  &kp LEFT  &kp RIGHT          &kp BSPC   &lt 4 DEL    &lt 6 END       &kp PG_DN  &kp ENTER  &kp SPACE          &kp UP  &kp DOWN   &kp LBKT  &kp RBKT  &mo 2
+&mo 2      &kp GRAVE  &kp CAPS  &kp LEFT  &kp RIGHT          &kp BSPC   &lt 4 DEL    &lt 6 END       &lt 7 PG_DN  &kp ENTER  &kp SPACE          &kp UP  &kp DOWN   &kp LBKT  &kp RBKT  &mo 2
             >;
         };
 
@@ -96,6 +360,17 @@
 &trans  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)  &trans  &trans  &kp LS(N6)  &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &kp LS(N0)  &trans
 &trans  &kp LS(GRAVE)  &kp GRAVE  &kp LS(MINUS)  &kp MINUS  &kp EQUAL  &trans  &trans  &trans  &trans  &trans  &trans  &kp LS(LBKT)  &kp LBKT  &kp RBKT  &kp LS(RBKT)  &kp LS(SEMI)  &trans
 &trans  &kp BSLH  &kp LS(BSLH)  &kp LS(COMMA)  &kp LS(DOT)  &kp LS(EQUAL)  &trans  &trans  &kp FSLH  &kp LS(FSLH)  &kp SQT  &kp LS(SQT)  &kp SEMI  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        tmux {
+            display-name = "Tmux";
+            bindings = <
+&trans  &tm_window_1  &tm_window_2  &tm_window_3  &tm_window_4  &tm_window_5  &trans  &trans  &tm_window_6  &tm_window_7  &tm_window_8  &tm_window_9  &trans  &trans
+&trans  &tm_sessions  &tm_windows  &tm_paste  &tm_reload  &tm_command  &trans  &trans  &tm_split_lr  &tm_split_tb  &tm_zoom  &tm_layout  &tm_close  &trans
+&trans  &tm_resize_left  &tm_resize_down  &tm_resize_up  &tm_resize_right  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &tm_left  &tm_down  &tm_up  &tm_right  &tm_copy  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &tm_prev  &tm_next  &tm_new  &tm_rename  &tm_detach  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
